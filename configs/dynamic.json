@@ -1,0 +1,18 @@
+{
+  "dataset": "lfr_1000_mu_03",
+  "seed": 42,
+  "batches": 8,
+  "edge_updates_per_batch": 20,
+  "node_insertions_per_batch": 2,
+  "node_deletions_per_batch": 1,
+  "internal_edge_probability": 0.7,
+  "new_node_degree": 10,
+  "local_hops": 1,
+  "local_rounds": 10,
+  "blackhole": {
+    "dimension": 2,
+    "alpha": 0.01,
+    "min_pts": 5,
+    "pruning": 0.1
+  }
+}

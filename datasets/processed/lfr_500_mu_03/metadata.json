@@ -1,0 +1,18 @@
+{
+  "name": "lfr_500_mu_03",
+  "generator": "networkx.LFR_benchmark_graph",
+  "nodes": 500,
+  "edges": 3452,
+  "mu": 0.3,
+  "tau1": 3.0,
+  "tau2": 1.5,
+  "average_degree_requested": 12,
+  "average_degree_actual": 13.808,
+  "min_community": 20,
+  "max_community": 100,
+  "community_count": 12,
+  "seed_requested": 2526,
+  "seed_used": 2528,
+  "connected_components": 1,
+  "has_ground_truth": true
+}

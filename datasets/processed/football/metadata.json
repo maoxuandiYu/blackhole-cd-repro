@@ -1,0 +1,8 @@
+{
+  "name": "football",
+  "nodes": 115,
+  "edges": 613,
+  "has_ground_truth": true,
+  "source_edges": "E:\\2026.6.5homework\\datasets\\raw\\football.dat",
+  "source_labels": "E:\\2026.6.5homework\\datasets\\raw\\football_cmty.dat"
+}

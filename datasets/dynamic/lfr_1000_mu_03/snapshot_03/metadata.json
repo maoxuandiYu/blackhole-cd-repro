@@ -1,0 +1,235 @@
+{
+  "batch": 3,
+  "updates": [
+    {
+      "operation": "insert_edge",
+      "u": 554,
+      "v": 862
+    },
+    {
+      "operation": "delete_edge",
+      "u": 119,
+      "v": 440
+    },
+    {
+      "operation": "insert_edge",
+      "u": 566,
+      "v": 965
+    },
+    {
+      "operation": "delete_edge",
+      "u": 171,
+      "v": 446
+    },
+    {
+      "operation": "insert_edge",
+      "u": 207,
+      "v": 674
+    },
+    {
+      "operation": "delete_edge",
+      "u": 347,
+      "v": 539
+    },
+    {
+      "operation": "insert_edge",
+      "u": 443,
+      "v": 486
+    },
+    {
+      "operation": "delete_edge",
+      "u": 317,
+      "v": 398
+    },
+    {
+      "operation": "insert_edge",
+      "u": 56,
+      "v": 922
+    },
+    {
+      "operation": "delete_edge",
+      "u": 498,
+      "v": 509
+    },
+    {
+      "operation": "insert_edge",
+      "u": 633,
+      "v": 852
+    },
+    {
+      "operation": "delete_edge",
+      "u": 641,
+      "v": 887
+    },
+    {
+      "operation": "insert_edge",
+      "u": 310,
+      "v": 789
+    },
+    {
+      "operation": "delete_edge",
+      "u": 356,
+      "v": 622
+    },
+    {
+      "operation": "insert_edge",
+      "u": 103,
+      "v": 832
+    },
+    {
+      "operation": "delete_edge",
+      "u": 708,
+      "v": 940
+    },
+    {
+      "operation": "insert_edge",
+      "u": 719,
+      "v": 996
+    },
+    {
+      "operation": "delete_edge",
+      "u": 432,
+      "v": 659
+    },
+    {
+      "operation": "insert_edge",
+      "u": 178,
+      "v": 223
+    },
+    {
+      "operation": "delete_edge",
+      "u": 40,
+      "v": 651
+    },
+    {
+      "operation": "insert_node",
+      "node": 1005,
+      "label": 20,
+      "neighbors": [
+        150,
+        192,
+        285,
+        315,
+        436,
+        456,
+        585,
+        593,
+        854,
+        953
+      ]
+    },
+    {
+      "operation": "insert_node",
+      "node": 1006,
+      "label": 18,
+      "neighbors": [
+        74,
+        96,
+        166,
+        244,
+        304,
+        355,
+        367,
+        486,
+        510,
+        582
+      ]
+    },
+    {
+      "operation": "delete_node",
+      "node": 854,
+      "label": 20,
+      "neighbors": [
+        51,
+        192,
+        274,
+        421,
+        476,
+        541,
+        565,
+        572,
+        613,
+        631,
+        775,
+        1005
+      ]
+    }
+  ],
+  "affected_stable_nodes": [
+    40,
+    51,
+    56,
+    74,
+    96,
+    103,
+    119,
+    150,
+    166,
+    171,
+    178,
+    192,
+    207,
+    223,
+    244,
+    274,
+    285,
+    304,
+    310,
+    315,
+    317,
+    347,
+    355,
+    356,
+    367,
+    398,
+    421,
+    432,
+    436,
+    440,
+    443,
+    446,
+    456,
+    476,
+    486,
+    498,
+    509,
+    510,
+    539,
+    541,
+    554,
+    565,
+    566,
+    572,
+    582,
+    585,
+    593,
+    613,
+    622,
+    631,
+    633,
+    641,
+    651,
+    659,
+    674,
+    708,
+    719,
+    775,
+    789,
+    832,
+    852,
+    862,
+    887,
+    922,
+    940,
+    953,
+    965,
+    996,
+    1005,
+    1006
+  ],
+  "source": "lfr_1000_mu_03",
+  "nodes": 1003,
+  "edges": 6646,
+  "stable_id_min": 1,
+  "stable_id_max": 1006
+}

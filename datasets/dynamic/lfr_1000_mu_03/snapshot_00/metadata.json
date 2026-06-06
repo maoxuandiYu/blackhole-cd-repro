@@ -1,0 +1,9 @@
+{
+  "batch": 0,
+  "updates": [],
+  "source": "lfr_1000_mu_03",
+  "nodes": 1000,
+  "edges": 6619,
+  "stable_id_min": 1,
+  "stable_id_max": 1000
+}

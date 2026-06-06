@@ -1,0 +1,36 @@
+{
+  "datasets": [
+    "karate",
+    "football",
+    "lfr_500_mu_01",
+    "lfr_500_mu_03",
+    "lfr_500_mu_05",
+    "lfr_500_mu_06",
+    "lfr_1000_mu_01",
+    "lfr_1000_mu_03",
+    "lfr_1000_mu_05",
+    "lfr_1000_mu_06"
+  ],
+  "algorithms": [
+    "blackhole",
+    "louvain",
+    "infomap",
+    "labelprop",
+    "spectral",
+    "fr_kmeans"
+  ],
+  "seeds": [42, 43, 44, 45, 46],
+  "blackhole": {
+    "dimension": 2,
+    "alpha": 0.01,
+    "min_pts": 5,
+    "pruning": 0.1
+  },
+  "louvain": {
+    "resolution": 1.0
+  },
+  "paper_baselines": {
+    "infomap_trials": 10,
+    "fr_iterations": 50
+  }
+}

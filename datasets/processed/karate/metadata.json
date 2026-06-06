@@ -1,0 +1,8 @@
+{
+  "name": "karate",
+  "nodes": 34,
+  "edges": 78,
+  "has_ground_truth": true,
+  "source_edges": "E:\\2026.6.5homework\\datasets\\raw\\karate.dat",
+  "source_labels": "E:\\2026.6.5homework\\datasets\\raw\\karate_cmty.dat"
+}

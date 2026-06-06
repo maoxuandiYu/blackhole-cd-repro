@@ -1,0 +1,34 @@
+__pycache__/
+*.pyc
+blackhole/blackhole.exe
+blackhole/src/src.tar.gz
+
+logs/*
+!logs/.gitkeep
+
+# 实验结果不上传
+results/
+
+# 作业 PDF
+Project 2.pdf
+
+# 数据集生成 / 预处理脚本
+scripts/generate_lfr.py
+scripts/prepare_lfr_datasets.py
+scripts/generate_dynamic_stream.py
+scripts/prepare_paper_datasets.py
+scripts/preprocess_graph.py
+
+# 绘图脚本（图表已在 figures/）
+scripts/plot_results.py
+scripts/plot_dynamic_results.py
+
+# 未参与主实验的数据
+datasets/raw/
+datasets/processed/amazon/
+datasets/processed/dblp/
+datasets/processed/lfr_50000_author_mu_05/
+configs/paper_experiments.json
+
+# 单元测试
+tests/
